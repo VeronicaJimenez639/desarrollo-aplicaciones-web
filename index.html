@@ -1,17 +1,129 @@
+
 <!DOCTYPE html>
+<!-- Define un documento HTML5 y establece el idioma español -->
 <html lang="es">
+
+<!-- Contiene la configuración y el título de la página -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Desarrollo Web</title>
+    <title>NexaTech - Tienda de Tecnología</title>
 </head>
+
+<!-- Contiene todos los elementos de la página web -->
 <body>
 
-    <h1>Desarrollo Web</h1>
+    <!-- Encabezado que presenta el nombre y eslogan de la tienda -->
+    <header>
+        <h1>NexaTech - Tienda de Tecnología</h1>
+        <p>Tecnología que conecta con tu mundo.</p>
 
-    <h2>Proyecto para aprender a crear páginas y aplicaciones web</h2>
+        <!-- Menú con enlaces internos que se conectan con el id de cada sección -->
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#quienes-somos">Quiénes Somos</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <h3>Desarrollado por: Verónica Jiménez</h3>
+    <!-- Agrupa el contenido principal de la página -->
+    <main>
+
+        <!-- Sección que presenta brevemente el negocio -->
+        <section id="inicio">
+            <h2>Inicio</h2>
+            <p>Bienvenidos a NexaTech, una tienda de tecnología donde encontrarás equipos informáticos, dispositivos electrónicos y accesorios para tus actividades diarias.</p>
+        </section>
+
+        <!-- Sección que describe el negocio, sus objetivos y su visión -->
+        <section id="quienes-somos">
+            <h2>Quiénes Somos</h2>
+
+            <p>NexaTech es un emprendimiento dedicado a la venta de equipos y accesorios tecnológicos. Nuestro objetivo es ofrecer productos que faciliten las actividades académicas, laborales y personales de nuestros clientes. Contamos con una variedad de computadoras, laptops, teléfonos inteligentes, audífonos, teclados y otros accesorios.</p>
+
+            <p>Buscamos brindar una atención personalizada y ayudar a cada cliente a elegir los productos que mejor se adapten a sus necesidades y presupuesto. A través de nuestra página web queremos dar a conocer nuestros productos, compartir información útil sobre tecnología y facilitar la comunicación con nuestros clientes. Nuestra visión es crecer como un negocio responsable, innovador y comprometido con la calidad de sus productos y la satisfacción de quienes confían en nosotros.</p>
+
+            <!-- Muestra una imagen guardada en la carpeta imagenes -->
+            <img src="imagenes/tecnologia.jpg" alt="Computadora portátil, teléfono y audífonos" width="400">
+
+            <p>Imagen referencial: <a href="https://www.pexels.com/photo/gadgets-on-a-table-8004014/">Darina Belonogova - Pexels</a></p>
+        </section>
+
+        <!-- Sección que presenta los productos mediante una lista desordenada -->
+        <section id="productos">
+            <h2>Nuestros Productos</h2>
+
+            <ul>
+                <li>Computadoras de escritorio.</li>
+                <li>Laptops y equipos portátiles.</li>
+                <li>Teléfonos inteligentes y tablets.</li>
+                <li>Teclados y mouse.</li>
+                <li>Audífonos y parlantes.</li>
+                <li>Monitores y cámaras web.</li>
+                <li>Memorias USB y discos de almacenamiento.</li>
+                <li>Cargadores, cables y accesorios tecnológicos.</li>
+            </ul>
+
+            <!-- Artículo informativo de interés para los clientes -->
+            <article>
+                <h3>¿Cómo elegir una laptop?</h3>
+                <p>Conoce algunas recomendaciones para elegir una computadora portátil según tus necesidades de estudio o trabajo.</p>
+
+                <!-- Iframe permite insertar un video de YouTube en la página -->
+                <iframe width="560" height="315"
+                    src="https://www.youtube.com/embed/rn1qUFXCBFE"
+                    title="Cómo elegir una laptop"
+                    allowfullscreen>
+                </iframe>
+
+                <p>Video de Hiraoka: <a href="https://www.youtube.com/watch?v=rn1qUFXCBFE">Ver en YouTube</a></p>
+            </article>
+        </section>
+
+        <!-- Sección que contiene los datos de contacto y las redes sociales -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+
+            <p>Correo electrónico: <a href="mailto:nexatech@example.com">nexatech@example.com</a></p>
+            <p>Teléfono: +593 99 000 0000</p>
+            <p>Dirección: Av. Alejandro Labaka y Sergio Sáenz. El Coca, Ecuador.</p>
+
+            <h3>Redes sociales</h3>
+            <ul>
+                <li><a href="https://www.facebook.com/">Facebook</a></li>
+                <li><a href="https://www.instagram.com/">Instagram</a></li>
+            </ul>
+
+        </section>
+
+    </main>
+
+    <!-- Contiene información complementaria sobre el negocio -->
+    <aside>
+        <h2>Información adicional</h2>
+
+        <h3>Horarios de atención</h3>
+        <p>Lunes a viernes: 08:00 a 18:00.</p>
+        <p>Sábados: 09:00 a 13:00.</p>
+
+        <h3>Beneficios para nuestros clientes</h3>
+        <ul>
+            <li>Atención personalizada.</li>
+            <li>Asesoramiento para la elección de productos.</li>
+            <li>Variedad de equipos y accesorios tecnológicos.</li>
+        </ul>
+    </aside>
+
+    <!-- Pie de página con los derechos reservados y los datos académicos -->
+    <footer>
+        <p>&copy; 2026 NexaTech - Todos los derechos reservados.</p>
+        <p>Estudiante: Jiménez Meléndez Verónica Andrea</p>
+        <p>Asignatura: Desarrollo de Aplicaciones Web "E"</p>
+        <p>Período lectivo: 2026-2027</p>
+    </footer>
 
 </body>
 </html>
