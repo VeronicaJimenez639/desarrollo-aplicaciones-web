@@ -18,8 +18,11 @@
 
     <!-- Encabezado que presenta el nombre y eslogan de la tienda -->
     <header>
-        <h1>NexaTech - Tienda de Tecnología</h1>
-        <p>Tecnología que conecta con tu mundo.</p>
+        <!-- Nombre y eslogan de la tienda -->
+        <div class="bg-primary text-white text-center p-3">
+            <h1 class="fw-bold">NexaTech - Tienda de Tecnología</h1>
+            <p class="mb-0">Tecnología que conecta con tu mundo.</p>
+        </div>
 
         <!-- Menú de navegación responsivo con Bootstrap -->
         <nav class="navbar navbar-expand-md navbar-dark bg-dark">
@@ -60,10 +63,22 @@
     <!-- Agrupa el contenido principal de la página -->
     <main>
 
-        <!-- Sección que presenta brevemente el negocio -->
-        <section id="inicio">
-            <h2>Inicio</h2>
-            <p>Bienvenidos a NexaTech, una tienda de tecnología donde encontrarás equipos informáticos, dispositivos electrónicos y accesorios para tus actividades diarias.</p>
+        <!-- Sección de inicio con presentación y botón de productos -->
+        <section id="inicio" class="bg-light text-center py-5">
+            <div class="container">
+                <h2 class="fw-bold">Bienvenidos a NexaTech</h2>
+
+                <p class="lead">
+                    En nuestra tienda de tecnología encontrarás equipos
+                    informáticos, dispositivos electrónicos y accesorios
+                    para tus actividades diarias.
+                </p>
+
+                <!-- Botón que dirige a la sección de productos -->
+                <a href="#productos" class="btn btn-primary m-3">
+                    Ver nuestros productos
+                </a>
+            </div>
         </section>
 
         <!-- Sección que describe el negocio, sus objetivos y su visión -->
