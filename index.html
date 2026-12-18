@@ -235,20 +235,86 @@
             </div>
         </section>
 
-        <!-- Sección que contiene los datos de contacto y las redes sociales -->
-        <section id="contacto">
-            <h2>Contacto</h2>
+        <!-- Sección de contacto -->
+        <section id="contacto" class="container py-5">
 
-            <p>Correo electrónico: <a href="mailto:nexatech@example.com">nexatech@example.com</a></p>
-            <p>Teléfono: +593 99 000 0000</p>
-            <p>Dirección: Av. Alejandro Labaka y Sergio Sáenz. El Coca, Ecuador.</p>
+            <h2 class="text-center fw-bold mb-4">Contacto</h2>
 
-            <h3>Redes sociales</h3>
-            <ul>
-                <li><a href="https://www.facebook.com/">Facebook</a></li>
-                <li><a href="https://www.instagram.com/">Instagram</a></li>
-            </ul>
+            <div class="row g-4">
 
+                <!-- Datos de contacto y redes sociales -->
+                <div class="col-md-5">
+
+                    <h3>Contáctanos</h3>
+
+                    <p><strong>Correo:</strong> nexatech@example.com</p>
+                    <p><strong>Teléfono:</strong> +593 99 000 0000</p>
+                    <p><strong>Dirección:</strong> Av. Alejandro Labaka
+                        y Sergio Sáenz. El Coca, Ecuador.</p>
+
+                    <!-- Botón de correo electrónico -->
+                    <a href="mailto:nexatech@example.com" class="btn btn-primary">
+                        Enviar correo
+                    </a>
+
+                    <h3 class="mt-4">Redes sociales</h3>
+
+                    <a href="https://www.facebook.com/"
+                       class="btn btn-outline-primary">
+                        Facebook
+                    </a>
+
+                    <a href="https://www.instagram.com/"
+                       class="btn btn-outline-danger">
+                        Instagram
+                    </a>
+
+                </div>
+
+                <!-- Formulario de contacto -->
+                <div class="col-md-7">
+                    <form class="border rounded shadow-sm p-4"
+                          onsubmit="event.preventDefault(); alert('Formulario válido. Demostración sin envío de datos.');">
+
+                        <!-- Campo para ingresar el nombre -->
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">Nombre</label>
+                            <input type="text" id="nombre" name="nombre"
+                                   class="form-control" required>
+                        </div>
+
+                        <!-- Campo para ingresar el correo -->
+                        <div class="mb-3">
+                            <label for="correo" class="form-label">
+                                Correo electrónico
+                            </label>
+                            <input type="email" id="correo" name="correo"
+                                   class="form-control" required>
+                        </div>
+
+                        <!-- Campo para ingresar el asunto -->
+                        <div class="mb-3">
+                            <label for="asunto" class="form-label">Asunto</label>
+                            <input type="text" id="asunto" name="asunto"
+                                   class="form-control" required>
+                        </div>
+
+                        <!-- Campo para escribir el mensaje -->
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje"
+                                      class="form-control" rows="4" required></textarea>
+                        </div>
+
+                        <!-- Botón del formulario -->
+                        <button type="submit" class="btn btn-primary">
+                            Enviar mensaje
+                        </button>
+
+                    </form>
+                </div>
+
+            </div>
         </section>
 
     </main>
