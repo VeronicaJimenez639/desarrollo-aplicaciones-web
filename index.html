@@ -130,35 +130,109 @@
             </div>
         </section>
 
-        <!-- Sección que presenta los productos mediante una lista desordenada -->
-        <section id="productos">
-            <h2>Nuestros Productos</h2>
+        <!-- Sección de productos con tarjetas de Bootstrap -->
+        <section id="productos" class="bg-light py-5">
+            <div class="container">
+                
+                <h2 class="text-center fw-bold mb-4">Nuestros Productos</h2>
 
-            <ul>
-                <li>Computadoras de escritorio.</li>
-                <li>Laptops y equipos portátiles.</li>
-                <li>Teléfonos inteligentes y tablets.</li>
-                <li>Teclados y mouse.</li>
-                <li>Audífonos y parlantes.</li>
-                <li>Monitores y cámaras web.</li>
-                <li>Memorias USB y discos de almacenamiento.</li>
-                <li>Cargadores, cables y accesorios tecnológicos.</li>
-            </ul>
+                <!-- Grilla responsiva de productos -->
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                    
+                    <!-- Tarjeta de computadoras -->
+                    <div class="col">
+                        <div class="card h-100 shadow-sm p-3">
+                            <h3 class="h5 text-primary">Computadoras de escritorio</h3>
+                            <p>Equipos para el hogar, estudio y trabajo.</p>
+                        </div>
+                    </div>
 
-            <!-- Artículo informativo de interés para los clientes -->
-            <article>
+                    <!-- Tarjeta de laptops -->
+                    <div class="col">
+                        <div class="card h-100 shadow-sm p-3">
+                            <h3 class="h5 text-primary">Computadoras portátiles</h3>
+                            <p>Equipos para estudiar y trabajar desde cualquier lugar.</p>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta de dispositivos móviles -->
+                    <div class="col">
+                        <div class="card h-100 shadow-sm p-3">
+                            <h3 class="h5 text-primary">Teléfonos y tablets</h3>
+                            <p>Dispositivos para comunicación y entretenimiento.</p>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta de periféricos -->
+                    <div class="col">
+                        <div class="card h-100 shadow-sm p-3">
+                            <h3 class="h5 text-primary">Teclados y mouse</h3>
+                            <p>Accesorios para trabajar con mayor comodidad.</p>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta de audio -->
+                    <div class="col">
+                        <div class="card h-100 shadow-sm p-3">
+                            <h3 class="h5 text-primary">Audífonos y parlantes</h3>
+                            <p>Equipos de audio para música y videollamadas.</p>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta de monitores -->
+                    <div class="col">
+                        <div class="card h-100 shadow-sm p-3">
+                            <h3 class="h5 text-primary">Monitores y cámaras web</h3>
+                            <p>Dispositivos para clases virtuales y reuniones.</p>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta de almacenamiento -->
+                    <div class="col">
+                        <div class="card h-100 shadow-sm p-3">
+                            <h3 class="h5 text-primary">Memorias USB y discos</h3>
+                            <p>Soluciones para almacenar y respaldar información.</p>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta de accesorios -->
+                    <div class="col">
+                        <div class="card h-100 shadow-sm p-3">
+                            <h3 class="h5 text-primary">Cargadores y cables</h3>
+                            <p>Accesorios para conectar y cargar tus dispositivos.</p>
+                        </div>
+                    </div>
+
+            </div>
+
+            <!-- Artículo informativo con video responsivo -->
+            <article class="text-center mt-5">
                 <h3>¿Cómo elegir una laptop?</h3>
-                <p>Conoce algunas recomendaciones para elegir una computadora portátil según tus necesidades de estudio o trabajo.</p>
 
-                <!-- Iframe permite insertar un video de YouTube en la página -->
-                <iframe width="560" height="315"
-                    src="https://www.youtube.com/embed/rn1qUFXCBFE"
-                    title="Cómo elegir una laptop"
-                    allowfullscreen>
-                </iframe>
+                <p>
+                    Conoce algunas recomendaciones para elegir una computadora
+                    portátil según tus necesidades de estudio o trabajo.
+                </p>
 
-                <p>Video de Hiraoka: <a href="https://www.youtube.com/watch?v=rn1qUFXCBFE">Ver en YouTube</a></p>
+                <!-- Adapta el video al tamaño de la pantalla -->
+                <div class="col-md-8 mx-auto">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/rn1qUFXCBFE"
+                                title="Cómo elegir una laptop"
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+                <p class="mt-2 small">
+                    Video de Hiraoka:
+                    <a href="https://www.youtube.com/watch?v=rn1qUFXCBFE">
+                        Ver en YouTube
+                    </a>
+                </p>
             </article>
+
+            </div>
         </section>
 
         <!-- Sección que contiene los datos de contacto y las redes sociales -->
