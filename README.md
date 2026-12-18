@@ -1,28 +1,21 @@
-# Desarrollo de Aplicaciones Web
+## Semana 4 - Diseño responsivo con CSS3 y Bootstrap
 
-## NexaTech - Tienda de Tecnología
+En este avance del proyecto NexaTech se mejoró la presentación
+visual de la página web mediante CSS3 y Bootstrap, manteniendo
+la estructura semántica desarrollada en la semana anterior.
 
-Proyecto integrador orientado al desarrollo de una tienda de productos tecnológicos.
+### Mejoras realizadas
 
-## Avances del proyecto
+- Integración de Bootstrap mediante CDN.
+- Menú de navegación responsivo.
+- Distribución de productos mediante tarjetas.
+- Adaptación de imágenes y video.
+- Formulario de contacto y botones.
+- Estilos personalizados, sombras y transiciones.
+- Media queries para dispositivos móviles.
 
-### Semana 2 - Mi primera página web
-- Creación de una página básica con HTML.
-- Configuración de Visual Studio Code y GitHub.
+### Tecnologías utilizadas
 
-### Semana 3 - HTML5 y etiquetas semánticas
-- Definición del emprendimiento NexaTech.
-- Implementación de etiquetas básicas y semánticas.
-- Creación de secciones y menú de navegación.
-- Incorporación de imágenes, listas, enlaces y video.
-
-## Tecnologías utilizadas
 - HTML5
-- Visual Studio Code
-- Live Server
-- Git y GitHub
-
-## Datos académicos
-- **Estudiante:** Jiménez Meléndez Verónica Andrea
-- **Asignatura:** Desarrollo de Aplicaciones Web "E"
-- **Período lectivo:** 2026-2027
+- CSS3
+- Bootstrap 5.1.3
